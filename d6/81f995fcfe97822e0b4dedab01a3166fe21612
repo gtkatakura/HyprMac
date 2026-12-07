@@ -1,0 +1,46 @@
+HyprMac/Core/Input/TrackpadSwipeTap.swift
+  s_03515be29cab97::t_8aceab3c9db7c8 1-3,25,51-52,95-104
+  s_03515be29cab97::t_8c0a605d349b92 4-24,26-50,53-94,105-119
+HyprMac/Settings/MouseSettingsView.swift
+  s_03515be29cab97::t_29f9d0ce37a92a 2,62-67
+  s_03515be29cab97::t_70623d3b9a7584 15
+HyprMac/Core/WindowManager.swift
+  s_03515be29cab97::t_29f9d0ce37a92a 40,1305-1307,1467
+HyprMac/Models/UserConfig.swift
+  s_03515be29cab97::t_79cadb8dcca95b 50-54,369,409,636,651,788,859
+  s_03515be29cab97::t_ca0c487a0f8bae 635
+HyprMacTests/ConfigMigrationTests.swift
+  s_03515be29cab97::t_29f9d0ce37a92a 168
+  s_03515be29cab97::t_ca0c487a0f8bae 167,179
+HyprMac.xcodeproj/project.pbxproj
+  s_03515be29cab97::t_f0a96aefc8c6e3 213,310,525,786,897,1300,1466,1783,1979,2131
+HyprMacTests/SwipeTrackerTests.swift
+  s_03515be29cab97::t_a9a910f7e456f9 31,34-35,37-40
+  s_03515be29cab97::t_4cde2c1727931c 32-33,36
+  s_03515be29cab97::t_4964ccba1e1a78 1-30,41
+HyprMac/Settings/SettingsView.swift
+  s_03515be29cab97::t_29f9d0ce37a92a 330
+HyprMac/Models/UserConfigDefaults.swift
+  s_03515be29cab97::t_79cadb8dcca95b 41-42
+HyprMac/Persistence/ConfigStore.swift
+  s_03515be29cab97::t_79cadb8dcca95b 930,969
+  s_03515be29cab97::t_ca0c487a0f8bae 1048
+docs/external-control.md
+  s_03515be29cab97::t_72a91bf4d57e42 76-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d681f995fcfe97822e0b4dedab01a3166fe21612",
+  "prompts": {},
+  "sessions": {
+    "s_03515be29cab97": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ee3abb62-3043-4149-8894-6d7436a0579d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "gtkatakura <gt.katakura@gmail.com>"
+    }
+  }
+}
